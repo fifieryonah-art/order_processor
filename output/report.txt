@@ -1,0 +1,34 @@
+ORDER PROCESSING REPORT
+=======================
+
+SUMMARY
+  Orders processed : 5
+  Gross subtotal   : 2,076.26
+  Total discounts  : 183.57
+  Total tax        : 151.42
+  Total revenue    : 2,044.11
+  Average order    : 408.82
+
+TOP CUSTOMERS (by revenue)
+  1. Grace Auma (C-03) - 1 order(s), 1,106.81
+  2. Brian Okello (C-02) - 2 order(s), 610.20
+  3. Amina Nakato (C-01) - 2 order(s), 327.10
+
+SALES PER DAY
+  2026-12-01 - 2 order(s), 828.79
+  2026-12-02 - 1 order(s), 49.11
+  2026-12-03 - 2 order(s), 1,166.21
+
+TOP PRODUCTS (by units sold)
+  USB-CABLE - 23 unit(s), gross 229.77
+  MOUSE - 13 unit(s), gross 201.50
+  MONITOR - 5 unit(s), gross 600.00
+
+DATA ISSUES (7)
+  [order O-1005] Missing or empty 'customerId'; order rejected.
+  [order O-1006] Missing or invalid 'orderDate' (expected yyyy-MM-dd); order rejected.
+  [order O-1007] Item 1 skipped: 'quantity' for KEYBOARD must be a positive whole number.
+  [order O-1007] Item 2 skipped: 'quantity' for HEADSET must be a positive whole number.
+  [order O-1008] No valid items; order rejected.
+  [order O-1001] Duplicate orderId; later entry ignored.
+  [entry #10] Entry is not a JSON object.
