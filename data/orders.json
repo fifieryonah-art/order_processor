@@ -1,0 +1,83 @@
+[
+  {
+    "orderId": "O-1001",
+    "customerId": "C-01",
+    "customerName": "Amina Nakato",
+    "orderDate": "2026-12-01",
+    "items": [
+      { "sku": "KEYBOARD", "quantity": 2, "unitPrice": 45.00 },
+      { "sku": "MOUSE", "quantity": 12, "unitPrice": 15.50 }
+    ]
+  },
+  {
+    "orderId": "O-1002",
+    "customerId": "C-02",
+    "customerName": "Brian Okello",
+    "orderDate": "2026-12-01",
+    "promoCode": "SAVE10",
+    "items": [
+      { "sku": "MONITOR", "quantity": 5, "unitPrice": 120.00 }
+    ]
+  },
+  {
+    "orderId": "O-1003",
+    "customerId": "C-01",
+    "customerName": "Amina Nakato",
+    "orderDate": "2026-12-02",
+    "promoCode": "WELCOME15",
+    "items": [
+      { "sku": "USB-CABLE", "quantity": 3, "unitPrice": 9.99 },
+      { "sku": "MOUSE", "quantity": 1, "unitPrice": 15.50 }
+    ]
+  },
+  {
+    "orderId": "O-1004",
+    "customerId": "C-03",
+    "customerName": "Grace Auma",
+    "orderDate": "2026-12-03",
+    "promoCode": "NOTACODE",
+    "items": [
+      { "sku": "LAPTOP", "quantity": 1, "unitPrice": 899.99 },
+      { "sku": "USB-CABLE", "quantity": 20, "unitPrice": 9.99 }
+    ]
+  },
+  {
+    "orderId": "O-1005",
+    "customerName": "No Customer Id",
+    "orderDate": "2026-12-03",
+    "items": [ { "sku": "MOUSE", "quantity": 1, "unitPrice": 15.50 } ]
+  },
+  {
+    "orderId": "O-1006",
+    "customerId": "C-04",
+    "customerName": "Bad Date",
+    "orderDate": "03/12/2026",
+    "items": [ { "sku": "MOUSE", "quantity": 1, "unitPrice": 15.50 } ]
+  },
+  {
+    "orderId": "O-1007",
+    "customerId": "C-02",
+    "customerName": "Brian Okello",
+    "orderDate": "2026-12-03",
+    "items": [
+      { "sku": "KEYBOARD", "quantity": -2, "unitPrice": 45.00 },
+      { "sku": "HEADSET", "quantity": "two", "unitPrice": 30.00 },
+      { "sku": "WEBCAM", "quantity": 1, "unitPrice": 55.00 }
+    ]
+  },
+  {
+    "orderId": "O-1008",
+    "customerId": "C-05",
+    "customerName": "Empty Order",
+    "orderDate": "2026-12-04",
+    "items": []
+  },
+  {
+    "orderId": "O-1001",
+    "customerId": "C-09",
+    "customerName": "Duplicate Id",
+    "orderDate": "2026-12-04",
+    "items": [ { "sku": "MOUSE", "quantity": 1, "unitPrice": 15.50 } ]
+  },
+  "this is not an order"
+]
